@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KOREKARA アプリの見本</title><link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Mincho;font-weight:600;font-display:swap;src:url(../fonts/mincho-600.woff2) format('woff2')}
+@font-face{font-family:Kaku;font-weight:500;font-display:swap;src:url(../fonts/kaku-500.woff2) format('woff2')}
+@font-face{font-family:Kaku;font-weight:700;font-display:swap;src:url(../fonts/kaku-700.woff2) format('woff2')}
+:root{--kami:#fdf8ef;--beni:#c23323;--fuka:#17382a;--mi:#17642f;--usu:#56625a;--line:#ddd8ca;color-scheme:light}
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;background:#ece5d6;color:var(--fuka);font:500 16px/1.7 Kaku,"Hiragino Sans","Yu Gothic",sans-serif}
+h1,h2,h3,p{margin:0}h1,h2,h3,.m{font-family:Mincho,"Hiragino Mincho ProN","Yu Mincho",serif;font-weight:600;line-height:1.42}
+button,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0}:focus-visible{outline:3px solid #2b5fa8;outline-offset:2px}
+.app{width:100%;max-width:440px;min-height:100dvh;margin:0 auto;background:var(--kami);display:flex;flex-direction:column;position:relative}
+@media(min-width:600px){body{padding:24px 0}.app{min-height:min(900px,calc(100dvh - 48px));border:1px solid #8d978c;border-radius:22px;overflow:hidden}}
+.bar{display:flex;align-items:center;justify-content:space-between;margin:0 20px;padding:12px 0;border-bottom:1px solid var(--line);min-height:66px}.bar h1{font-size:25px}.bar .n{font:600 19px/1 Mincho,serif;min-width:44px;text-align:right}
+.ic{width:44px;height:44px;display:grid;place-items:center;margin-left:-10px}.ic.r{margin:0 -10px 0 0}.ic svg{width:26px}
+main{flex:1;display:flex;flex-direction:column}.pad{padding-inline:22px}.sp{flex:1;min-height:18px}
+.stamp{display:inline-block;color:var(--beni);border:2px solid var(--beni);border-radius:9px;padding:3px 14px;font-size:21px;transform:rotate(-3deg);margin:20px 0 10px}
+.town{font-size:min(9.800vw,42px);white-space:nowrap;line-height:1.3}.fude{display:block;width:130px;margin:0 0 10px auto;margin-right:18%}
+.ph{width:100%;display:block;aspect-ratio:425/250;object-fit:cover}
+.say{font-size:34px;padding-top:18px}.say span,.q span{display:block}.q{font-size:27px;padding:20px 0 16px}
+.faces{display:flex;justify-content:space-between;gap:6px;padding:20px 0 6px}.face{position:relative;width:18.200%;text-align:center;font-size:12px;line-height:1.5}.face img{width:100%;aspect-ratio:1;border-radius:50%;display:block}.face span{position:relative;display:block}.face i{position:absolute;right:-3px;bottom:-3px;width:25px;height:25px;border-radius:50%;border:2px solid #8d978c;background:#fff;display:grid;place-items:center}.face i.ok{background:var(--mi);border-color:var(--mi)}.face svg{width:13px}
+.rule{display:flex;align-items:center;gap:16px;font-size:18px;color:var(--fuka)}.rule::before,.rule::after{content:"";height:1px;background:#b9bfb3;flex:1}
+.cta{display:flex;align-items:center;justify-content:center;position:relative;width:calc(100% - 40px);margin:14px 20px 18px;min-height:64px;background:var(--beni);color:#fff;border-radius:13px;font:600 25px/1.2 Mincho,serif}.cta:hover{background:#a5281a}.cta::after{content:"";position:absolute;right:24px;width:12px;height:12px;border:solid #fff;border-width:3px 3px 0 0;transform:rotate(45deg)}.cta:disabled{background:#a9a497;cursor:default}
+.lk{display:block;margin:-8px auto 10px;padding:8px 16px;text-decoration:underline;font-size:14px;color:var(--usu)}
+.op{display:flex;align-items:center;gap:18px;width:100%;text-align:left;background:#fffdf8;border:1.500px solid var(--line);border-radius:10px;padding:13px 20px;min-height:62px;margin-bottom:11px;font:600 20px/1.4 Mincho,serif}.op::before{content:"";flex:none;width:23px;height:23px;border-radius:50%;border:1.500px solid #7d877d;background:#fff}.op[aria-checked=true]{border-color:var(--mi);background:#edf3e5}.op[aria-checked=true]::before{border-color:var(--mi);background:radial-gradient(var(--mi) 0 45%,#fff 50%)}
+textarea,.u{font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;overflow-wrap:anywhere}textarea{width:100%;min-height:210px;border:1.500px solid #9aa39a;border-radius:10px;background:#fffefb;padding:16px 18px;font-size:19px;resize:vertical}
+.lock{display:flex;gap:9px;align-items:center;justify-content:center;color:var(--usu);font-size:15px;padding-top:12px}.lock svg{width:18px}
+.op2{display:grid;grid-template-columns:68px 1fr;gap:14px;border:1px solid var(--line);border-radius:10px;padding:13px 14px;margin-bottom:12px;background:#fffdf8}.op2 img{width:68px;border-radius:50%}.op2 h3{font-size:20px}.op2 small{font-size:14px;color:var(--usu)}
+.good{display:inline-flex;gap:8px;align-items:center;margin-top:7px;min-height:44px;padding:4px 18px;border-radius:24px;background:#e6eedd;font-weight:700;font-size:15px}.good svg{width:20px}.good[aria-pressed=true]{background:var(--mi);color:#fff}
+.now{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}.now b{flex:none;width:7em}
+.box{background:#e6eedd;border-radius:12px;padding:18px 20px;margin-top:16px}.ken{border:2px solid var(--beni);outline:6px solid #fff;border-radius:12px;background:#fff;text-align:center;padding:26px 14px;margin:22px 8px;transform:rotate(-3deg);box-shadow:0 8px 22px #17382a2e}.ken b{display:block;font-size:28px}
+.fuda{width:190px;margin:26px auto 10px;display:block}.go{animation:f .5s 3}@keyframes f{25%{transform:rotate(-13deg)}75%{transform:rotate(13deg)}}
+.menu{position:absolute;inset:0;background:var(--kami);z-index:9;display:flex;flex-direction:column}.menu[hidden]{display:none}.menu a,.menu .mi{display:block;width:100%;text-align:left;padding:18px 22px;border-bottom:1px solid var(--line);font:600 21px/1.4 Mincho,serif;color:inherit;text-decoration:none}
+.foot{text-align:center;font-size:12.500px;color:var(--usu);padding:0 16px 14px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body><div class="app" id="app"></div>
+<script>
+const T=[
+{t:'新潟県 十日町市',s:'十日町市',ph:['yuki','bus'],say:['車がなくても','暮らせる町へ。'],q:['人口減少が進む中、','移動手段をどう守る？'],o:['路線バスを維持する','予約制の乗合交通','地域の送迎を支える'],w:['電話予約も残したい。','通勤にも使えると嬉しい。','帰省のときも使えないかな。'],r:'電話での受け付けも合わせて、試せるか調べます。',g:'温泉入浴券'},
+{t:'雪見市（架空）',s:'雪見市',ph:['yuki','yuki'],say:['ひとりでも','安心な冬へ。'],q:['お年寄りの家の','雪かき、どうする？'],o:['近所どうしで組をつくる','若い人の仕事にする','冬だけ町の中心で暮らす'],w:['頼むときに、気を使わない形がいい。','部活の練習になるかも。','帰省に合わせて手伝えます。'],r:'この冬、1つの地区で小さく試します。',g:'雪下にんじんの引換券'},
+{t:'山根町（架空）',s:'山根町',ph:['tanada','tanada'],say:['この景色を、','次の人へ。'],q:['守る人が減る棚田、','これからどうする？'],o:['町の外の人と一緒に守る','一部を花畑や池に変える','残す場所を決めて絞る'],w:['草刈りがいちばん大変。','子どもと田植えをしたい。','草刈りの日だけ行きたい。'],r:'草刈りだけの参加を、来年から受け付けます。',g:'棚田のお米 2kg'},
+{t:'湯ノ沢町（架空）',s:'湯ノ沢町',ph:['onsen','onsen'],say:['湯けむりを、','100年先へ。'],q:['後継ぎのいない宿、','どう残す？'],o:['町の外から継ぐ人を探す','宿どうしで力を合わせる','泊まる以外の場所にする'],w:['湯だけは守りたい。','働きながら泊まれるといい。','1か月だけ手伝ってみたい。'],r:'1か月の「お試し番頭さん」を、宿の組合に相談します。',g:'温泉入浴券'}];
+const P=[['市内在住・70代',0],['市内在住・30代',1],['市外在住・40代',4]],EX='別の方法を考えたい';
+let S={i:+location.hash.slice(1)||0,v:0,pick:null,txt:'',good:{},re:1,log:[]};if(!T[S.i])S.i=0;
+const A=document.getElementById('app'),$=s=>A.querySelector(s),esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const sp=a=>a.map(x=>`<span>${x}</span>`).join(''),img=n=>`../img/${n}.jpg`;
+const ck='<svg viewBox="0 0 14 12" aria-hidden="true"><path d="M1 6l4 4 8-9" fill="none" stroke="#fff" stroke-width="2.600"/></svg>';
+const faces=m=>`<div class="faces">${[0,1,2,3,4].map(k=>{const ok=k==2?m==2:k!=3;return `<div class="face"><span><img src="${img('p'+(k+1))}" alt="${k==2?'あなた':'参加者'}">${m?`<i class="${ok?'ok':''}" role="img" aria-label="${ok?'回答ずみ':'まだ'}">${ok?ck:''}</i>`:''}</span>${k==2?'あなた':''}</div>`}).join('')}</div>`;
+const bar=(t,n)=>`<header class="bar"><button class="ic" data-b aria-label="戻る"><svg viewBox="0 0 26 26"><path d="M12 5l-8 8 8 8M4 13h19" fill="none" stroke="#17382a" stroke-width="2"/></svg></button><h1>${t}</h1><span class="n">${n}</span></header>`;
+const thumb='<svg viewBox="0 0 22 22" aria-hidden="true"><path d="M2 10h4v9H2zM6 11l4-8q3 0 2.500 3L12 9h6q2 0 1.500 2l-1.500 6q-.5 2-2.500 2H6" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round"/></svg>';
+const fuda='<svg class="fuda" id="fu" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#c23323" stroke-width="2"><circle cx="50" cy="50" r="47"/><path d="M46 13l24 7-15 54-24-7z" fill="#fdf8ef"/><path d="M7 72q9-12 18 0 9-12 18 0 9-12 18 0 9-12 18 0 8-11 15-1M16 83q9-12 18 0 9-12 18 0 9-12 18 0 8-12 14-2" stroke-width="1.700"/></g><g transform="rotate(16 50 42)" fill="#c23323" font-family="Mincho,serif" font-size="17"><text x="42" y="38">く</text><text x="42" y="57">じ</text></g></svg>';
+const V=[
+t=>`<header class="bar"><h1>KOREKARA</h1><button class="ic r" data-m aria-label="メニュー"><svg viewBox="0 0 26 26"><path d="M2 5h22M2 13h22M2 21h22" stroke="#17382a" stroke-width="2"/></svg></button></header><main><div class="pad"><span class="stamp m">今週のくじ</span><h2 class="town">${t.t}</h2><svg class="fude" viewBox="0 0 130 12" aria-hidden="true"><path d="M2 9Q60 1 128 3 70 6 2 9z" fill="#c23323"/></svg></div><img class="ph" src="${img(t.ph[0])}" alt="${t.s}の課題のイメージ"><div class="pad"><h2 class="say">${sp(t.say)}</h2>${faces(0)}<p class="rule m">5人の仲間</p></div><div class="sp"></div><button class="cta" data-v="1">課題を知る</button>${S.re?'<button class="lk" data-re>くじを引き直す（1回だけ）</button>':''}<p class="foot">見本です。登場する人は架空で、市や町と提携しているものではありません。</p></main>`,
+t=>bar('地域の課題','1 / 3')+`<main><img class="ph" src="${img(t.ph[1])}" alt="" style="margin-top:22px"><div class="pad"><h2 class="q">${sp(t.q)}</h2><div role="radiogroup" aria-label="あなたの考えに近いもの">${[...t.o,EX].map((x,k)=>`<button class="op" role="radio" aria-checked="${S.pick===k}" data-p="${k}">${x}</button>`).join('')}</div></div><div class="sp"></div><button class="cta" data-v="2" ${S.pick==null?'disabled':''}>自分の意見を書く</button></main>`,
+t=>bar('あなたの考え','2 / 3')+`<main class="pad" style="padding:0"><div class="pad">${faces(1)}<h2 class="q" style="padding-top:26px">${S.pick==3?'どんな方法がいい？':'そう考える理由は？'}</h2><textarea id="tx" maxlength="140" aria-label="あなたの考え" placeholder="1〜2行で大丈夫です">${esc(S.txt)}</textarea><p class="lock"><svg viewBox="0 0 18 20" aria-hidden="true"><path d="M5 9V6a4 4 0 0 1 8 0v3" fill="none" stroke="#56625a" stroke-width="2"/><rect x="2" y="9" width="14" height="10" rx="2" fill="#56625a"/></svg>回答するまで他の意見は見えません。</p></div><div class="sp"></div><button class="cta" id="post" data-v="3" ${S.txt.trim()?'':'disabled'}>回答を提出する</button></main>`,
+t=>bar('みんなの考え','3 / 3')+`<main><div class="pad">${faces(2)}<div style="height:12px"></div>${P.map((p,k)=>`<div class="op2"><img src="${img('p'+(p[1]+1))}" alt=""><div><small>${p[0]}</small><h3>${t.w[k]}</h3><button class="good" data-g="${k}" aria-pressed="${!!S.good[k]}">${thumb}参考になった</button></div></div>`).join('')}<div class="op2"><img src="${img('p3')}" alt=""><div><small>あなた</small><h3 class="u">${esc(S.txt)}</h3><button class="lk" style="margin:0;padding:8px 0" data-v="2">考えが変わったので直す</button></div></div><p class="rule" style="font-size:15px">交流は任意です。</p></div><div class="sp"></div><button class="cta" data-send>意見を届ける</button></main>`,
+t=>`<header class="bar"><h1>KOREKARA</h1></header><main><div class="pad"><h2 class="q" style="font-size:30px">${sp([t.s+'に、','届きました。'])}</h2><div class="now"><b>選んだ方法</b><span>${[...t.o,EX][S.pick]}</span></div><div class="now"><b>あなたの考え</b><span class="u">${esc(S.txt)}</span></div><div class="box"><small>1週間後、役場から（見本）</small><h3 style="font-size:21px;margin-top:4px">${t.r}</h3></div><p style="margin-top:18px">最後まで参加した人に、地域からのお礼のくじがあります。</p></div><div class="sp"></div><button class="cta" data-v="5">お礼のくじを引く</button></main>`,
+t=>`<header class="bar"><h1>地域から、ありがとう。</h1></header><main><div class="pad" id="gift">${fuda}<p class="rule m">引いています</p></div><div class="sp"></div><button class="cta" data-new disabled>次の課題に出会う</button><p class="foot">見本なので、必ず当たります。</p></main>`];
+function draw(){A.innerHTML=V[S.v](T[S.i])+`<div class="menu" id="mn" hidden></div>`;scrollTo(0,0);
+ if(S.v==5){$('#fu').classList.add('go');setTimeout(()=>{if(S.v!=5)return;const t=T[S.i];$('#gift').innerHTML=`<div class="ken m"><p>${t.s}からのお礼</p><b>${t.g}</b></div><p style="text-align:center">海外に住む人は、次に帰ったときに使えます。</p><div class="box"><small>半年後のお知らせ（見本）</small><h3 style="font-size:20px">考えた課題のその後が、写真つきで届きます。</h3></div>`;$('[data-new]').disabled=false},1500)}}
+const next=()=>{let n;do n=Math.floor(Math.random()*T.length);while(n==S.i);S.i=n};
+function menu(rec){const m=$('#mn');m.hidden=false;m.innerHTML=`<header class="bar"><h1>${rec?'わたしの記録':'メニュー'}</h1><button class="ic r" data-x aria-label="閉じる"><svg viewBox="0 0 26 26"><path d="M4 4l18 18M22 4L4 22" stroke="#17382a" stroke-width="2"/></svg></button></header>`+(rec?`<div class="pad" style="padding-top:18px"><h2>考えた課題 ${S.log.length}</h2>${S.log.map(l=>`<div class="now"><b>${l[0]}</b><span>${esc(l[1])}</span></div>`).join('')||'<p>意見を届けると、ここに残っていきます。</p>'}</div>`:'<button class="mi" data-rec>わたしの記録</button><a href="../town/index.html">役場の人の画面</a><a href="../index.html">KOREKARAについて</a>');m.querySelector('button').focus()}
+A.addEventListener('input',e=>{if(e.target.id=='tx'){S.txt=e.target.value;$('#post').disabled=!S.txt.trim()}});
+A.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if('m' in d)return menu();if('rec' in d)return menu(1);if('x' in d)return $('#mn').hidden=true;
+ if('b' in d)S.v--;else if(d.v){S.txt=S.txt.trim();S.v=+d.v}
+ else if(d.p){S.pick=+d.p;A.querySelectorAll('.op').forEach((o,k)=>o.setAttribute('aria-checked',k==S.pick));return $('.cta').disabled=false}
+ else if(d.g){S.good[d.g]=!S.good[d.g];return b.setAttribute('aria-pressed',S.good[d.g])}
+ else if('re' in d){S.re=0;next()}else if('send' in d){S.log.unshift([T[S.i].s,S.txt]);S.v=4}
+ else if('new' in d){next();S={...S,v:0,pick:null,txt:'',good:{},re:1}}
+ draw()});
+draw();
+</script></body></html>
