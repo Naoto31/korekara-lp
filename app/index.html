@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KOREKARA｜今週の町</title><meta name="description" content="毎週、知らない町が1つ、くじで届く。3分で、その町の物語に出会います。">
+<meta property="og:title" content="KOREKARA｜今週の町"><meta property="og:description" content="サッカー選手が、田んぼを守る町。3分でのぞいてみませんか。"><meta property="og:image" content="https://naoto31.github.io/korekara-lp/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><style>
+@font-face{font-family:Mincho;font-weight:600;font-display:swap;src:url(../fonts/mincho-600.woff2) format('woff2')}
+@font-face{font-family:Kaku;font-weight:500;font-display:swap;src:url(../fonts/kaku-500.woff2) format('woff2')}
+@font-face{font-family:Kaku;font-weight:700;font-display:swap;src:url(../fonts/kaku-700.woff2) format('woff2')}
+:root{--kami:#fdf8ef;--beni:#c23323;--fuka:#17382a;--mi:#17642f;--usu:#56625a;--line:#ddd8ca;color-scheme:light}
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;background:#ece5d6;color:var(--fuka);font:500 16px/1.7 Kaku,"Hiragino Sans","Yu Gothic",sans-serif}
+h1,h2,h3,p{margin:0}h1,h2,h3,.m{font-family:Mincho,"Hiragino Mincho ProN","Yu Mincho",serif;font-weight:600;line-height:1.42}
+button,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0}:focus-visible{outline:3px solid #2b5fa8;outline-offset:2px}
+.app{width:100%;max-width:440px;min-height:100dvh;margin:0 auto;background:var(--kami);display:flex;flex-direction:column;position:relative}
+@media(min-width:600px){body{padding:24px 0}.app{min-height:min(900px,calc(100dvh - 48px));border:1px solid #8d978c;border-radius:22px;overflow:hidden}}
+.bar{display:flex;align-items:center;justify-content:space-between;margin:0 20px;padding:12px 0;border-bottom:1px solid var(--line);min-height:66px}.bar h1{font-size:25px}.bar .n{font:600 19px/1 Mincho,serif;min-width:44px;text-align:right}
+.ic{width:44px;height:44px;display:grid;place-items:center;margin-left:-10px}.ic.r{margin:0 -10px 0 0}.ic svg{width:26px}
+main{flex:1;display:flex;flex-direction:column}.pad{padding-inline:22px}.sp{flex:1;min-height:18px}
+.stamp{display:inline-block;color:var(--beni);border:2px solid var(--beni);border-radius:9px;padding:3px 14px;font-size:21px;transform:rotate(-3deg);margin:20px 0 10px}
+.town{font-size:min(9.800vw,42px);white-space:nowrap;line-height:1.3}.fude{display:block;width:130px;margin:0 0 10px auto;margin-right:18%}
+.ph{width:100%;display:block;aspect-ratio:425/250;object-fit:cover}
+.say{font-size:34px;padding-top:18px}.say span,.q span{display:block}.q{font-size:27px;padding:20px 0 16px}
+.rule{display:flex;align-items:center;gap:16px;font-size:18px;color:var(--fuka)}.rule::before,.rule::after{content:"";height:1px;background:#b9bfb3;flex:1}
+.cta{display:flex;align-items:center;justify-content:center;position:relative;width:calc(100% - 40px);margin:14px 20px 18px;min-height:64px;background:var(--beni);color:#fff;border-radius:13px;font:600 25px/1.2 Mincho,serif}.cta:hover{background:#a5281a}.cta::after{content:"";position:absolute;right:24px;width:12px;height:12px;border:solid #fff;border-width:3px 3px 0 0;transform:rotate(45deg)}.cta:disabled{background:#a9a497;cursor:default}
+.lk{display:block;margin:-8px auto 10px;padding:8px 16px;text-decoration:underline;font-size:14px;color:var(--usu)}
+textarea,.u{font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;overflow-wrap:anywhere}textarea{width:100%;min-height:150px;border:1.500px solid #9aa39a;border-radius:10px;background:#fffefb;padding:16px 18px;font-size:19px;resize:vertical}
+.now{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}.now b{flex:none;width:7em}
+.box{background:#e6eedd;border-radius:12px;padding:18px 20px;margin-top:16px}.ken{border:2px solid var(--beni);outline:6px solid #fff;border-radius:12px;background:#fff;text-align:center;padding:26px 14px;margin:22px 8px;transform:rotate(-3deg);box-shadow:0 8px 22px #17382a2e}.ken b{display:block;font-size:28px}
+.fuda{width:190px;margin:26px auto 10px;display:block}.go{animation:f .5s 3}@keyframes f{25%{transform:rotate(-13deg)}75%{transform:rotate(13deg)}}
+.menu{position:absolute;inset:0;background:var(--kami);z-index:9;display:flex;flex-direction:column}.menu[hidden]{display:none}.menu a,.menu .mi{display:block;width:100%;text-align:left;padding:18px 22px;border-bottom:1px solid var(--line);font:600 21px/1.4 Mincho,serif;color:inherit;text-decoration:none}
+.foot{text-align:center;font-size:12.500px;color:var(--usu);padding:0 16px 14px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+.im{font-size:13px;color:var(--usu);white-space:nowrap}
+.fade{aspect-ratio:480/335;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}.tk{width:100%;display:block;filter:drop-shadow(0 5px 9px #17382a30)}
+.pill{display:inline-block;background:var(--mi);color:#fff;border-radius:20px;padding:4px 18px;font-weight:700;margin:18px 0 8px}.rbox{border:1.500px solid #b5ab9c;border-radius:10px;background:#fffdf8;padding:14px 18px;font-size:18px;line-height:1.750;margin-top:8px}
+.q{font-size:min(7vw,29px)}.lk.b{font-size:17px;padding:10px 16px}
+.deck{position:relative;flex:1;min-height:330px;margin:14px 26px 6px;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.card{position:absolute;inset:0;background:#fffdf8;border:1.5px solid var(--line);border-radius:20px;box-shadow:0 8px 24px #17382a22;padding:26px 24px;display:flex;flex-direction:column;justify-content:center;cursor:grab}
+.card p.x{font:600 min(7.4vw,31px)/1.55 Mincho,"Hiragino Mincho ProN",serif}.card small{position:absolute;left:24px;bottom:18px;color:var(--usu);font-size:14px}
+.card.b1{transform:scale(.95) translateY(16px);z-index:-1}.deck{isolation:isolate}
+.tag{position:absolute;top:20px;font:600 24px/1 Mincho,serif;border:3px solid;border-radius:10px;padding:9px 14px;opacity:0}.tag.y{left:20px;color:var(--beni);transform:rotate(-10deg)}.tag.n{right:20px;color:var(--usu);transform:rotate(10deg)}
+.two{display:flex;justify-content:center;gap:26px;padding:14px 0 4px}.two button{width:104px;font-weight:700;font-size:14px}.two i{display:grid;place-items:center;width:72px;height:72px;border-radius:50%;margin:0 auto 6px;background:#fffdf8;border:2px solid #8d978c}.two .y i{background:var(--beni);border-color:var(--beni)}.two svg{width:32px}
+.rk{padding:13px 0;border-bottom:1px solid var(--line)}.rk p{font:600 19px/1.5 Mincho,serif}.rk div{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--usu);margin-top:4px}.rk div i{height:9px;border-radius:5px;background:var(--beni)}
+.tie{display:flex;justify-content:center;align-items:center;padding:30px 0 12px}.tie img{width:132px;height:132px;border-radius:50%;object-fit:cover;border:4px solid #fffdf8;box-shadow:0 5px 16px #17382a30}.tie img+img{margin-left:-20px}
+.pc{padding:0;overflow:hidden;justify-content:flex-start}.deck.s{max-height:450px}.pc .art{flex:none;min-height:0;overflow:hidden;aspect-ratio:320/200;background:#dfe5d0}.pc .art>*{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}.pc .tx{padding:14px 20px 18px;flex:1;display:flex;flex-direction:column;justify-content:center}.pc h2{font-size:min(7.4vw,30px)}.pc p{font-size:min(4.300vw,17.5px);line-height:1.65;margin-top:4px}.kd{color:var(--beni);font-size:14px}.pc .tag{background:#fffdf8;z-index:1}
+.menu{overflow-y:auto;padding-bottom:24px}.rk a,.menu .rk a{display:inline;padding:0;border:0;font:inherit;text-decoration:underline;color:var(--beni)}
+.eve{display:grid;grid-template-columns:1fr auto;border:2px solid var(--beni);border-radius:12px;padding:14px 18px;margin-top:18px;background:#fffdf8}.eve span{font-size:14px;color:var(--beni);font-weight:700}.eve b{font:600 21px/1.2 Mincho,serif;color:var(--beni)}.eve h2,.eve p{grid-column:1/-1}.eve h2{font-size:23px;margin-top:2px}.eve p{font-size:14.5px}.eve a{color:var(--beni)}
+.ima{margin:0}.ima div{padding:9px 0;border-top:1px solid var(--line)}.ima dt{font-weight:700;color:var(--mi);font-size:14px}.ima dd{margin:0;font-size:16.5px;line-height:1.6}
+.map{display:block;width:100%;margin:10px 0 4px}.map rect{fill:#c9d1bb}.map .on{fill:var(--beni)}
+.op{display:flex;flex-direction:column;gap:12px;padding:20px 22px}.op button,.ch button{min-height:60px;border:1.5px solid #9aa39a;border-radius:13px;background:#fffefb;font-weight:700;font-size:18px;padding:10px 18px}.op button:hover,.ch button:hover{background:#e6eedd}
+.ch{display:grid;gap:8px;grid-template-columns:1fr 1fr;margin-top:10px}.ch.t{grid-template-columns:1fr 1fr 1fr}.ch button{min-height:52px;font-size:15.5px;padding:8px 6px}.ch button[aria-pressed=true]{background:var(--mi);border-color:var(--mi);color:#fff}
+.qs{padding-top:22px}.qs h2{font-size:21px}.big{display:flex;gap:10px;margin:16px 0}.big button{flex:1;min-height:56px;border:2px solid var(--fuka);border-radius:13px;font-weight:700}.big button[aria-pressed=true]{background:var(--fuka);color:#fff}
+.lnk{display:block;text-align:center;border:2px solid var(--beni);border-radius:13px;padding:13px;color:var(--beni);font-weight:700;margin-top:12px}.warn{background:#f8e3c8;font-size:13.5px;padding:8px 20px;text-align:center}.note{font-size:13.5px;color:var(--usu);line-height:1.7}
+</style></head><body><div class="app" id="app"></div>
+<script src="../data.js"></script><script src="api.js"></script><script>
+const T=KK.T[0],TOWN=/[?&]test\b/.test(location.search)?'test':'tokamachi',esc=KK.esc,OUT='https://www.tokamachishikankou.jp/',CHECK='2026年12月30日';
+// 最初に出す答えは運営が書いた例。参加した人の答えは、運営が確認したものだけが加わる
+const SEED=[0,1,3,4,8,9,13,15].map(k=>({id:'s'+k,x:T.A[k][0]}));
+const mem=LS.get();if(!mem.who){mem.who=crypto.randomUUID();LS.set({who:mem.who})}
+let S={v:mem.done&&mem.done[TOWN]?7:0,f:0,k:0,txt:'',ord:[],sw:{},a:{}},R={n:0,answers:[],votes:{}},Q=LS.get().q||[],busy=false,going=false;
+// 通信が切れても失わないように、いったん端末にためてから送る
+async function flush(){if(going||!DB.url)return;going=true;while(Q.length){const [f,a]=Q[0];try{await call(f,a)}catch(e){if(!(e.status>=400&&e.status<500))break}Q.shift();LS.set({q:Q})}going=false}
+const put=(f,a)=>{if(!DB.url)return;Q.push([f,{p_who:mem.who,p_town:TOWN,...a}]);LS.set({q:Q});flush()},rec=(k,item='',val=1)=>put('kk_rec',{p_kind:k,p_item:String(item),p_val:val});
+addEventListener('online',flush);
+const week=()=>{const d=new Date(Date.now()+324e5),t=new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate()));t.setUTCDate(t.getUTCDate()+4-(t.getUTCDay()||7));const y=t.getUTCFullYear();return y+'-W'+String(Math.ceil(((t-Date.UTC(y,0,1))/864e5+1)/7)).padStart(2,'0')};
+rec('visit',week());{const f=(new URLSearchParams(location.search).get('from')||'').replace(/[^A-Za-z0-9-]/g,'').slice(0,24);if(f)rec('from',f)}
+const load=()=>DB.url&&call('kk_town',{p_town:TOWN}).then(r=>{R=r;if(S.v==7)draw()}).catch(()=>{});load();
+const A=document.getElementById('app'),$=s=>A.querySelector(s),sp=a=>a.map(x=>`<span>${x}</span>`).join('');
+const heart='<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27L5 16q-5-7 1-11 6-3 10 3 4-6 10-3 6 4 1 11z" fill="#fff"/></svg>',cross='<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 8l16 16M24 8L8 24" stroke="#56625a" stroke-width="3" stroke-linecap="round"/></svg>';
+const shuf=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.floor(Math.random()*i--);[a[i],a[j]]=[a[j],a[i]]}return a};
+const bar=(t,n,b)=>`<header class="bar">${b===0?'':'<button class="ic" data-b aria-label="戻る"><svg viewBox="0 0 26 26"><path d="M12 5l-8 8 8 8M4 13h19" fill="none" stroke="#17382a" stroke-width="2"/></svg></button>'}<h1 style="font-size:23px">${t}</h1><span class="n">${n||''}</span></header>`;
+const spot=(k,c)=>{const p=T.P[k];return p?`<div class="card pc ${c}" ${c?'aria-hidden="true"':'id="cd" aria-live="polite"'}><span class="tag y" aria-hidden="true">気になる</span><span class="tag n" aria-hidden="true">ふつう</span><div class="art">${KK.pic(p[5],'../')}</div><div class="tx"><b class="kd">${p[0]}</b><h2>${p[1]}</h2><p>${p[2]}</p></div></div>`:''};
+const card=(k,c)=>{const a=S.ord[k];return a?`<div class="card ${c}" ${c?'aria-hidden="true"':'id="cd" aria-live="polite"'}><span class="tag y" aria-hidden="true">いいね</span><span class="tag n" aria-hidden="true">うーん</span><p class="x u">${esc(a.x)}</p><small>${a.id[0]=='s'?'運営が書いた例':'参加した人の答え'}</small></div>`:''};
+const deal=()=>{const u=shuf(R.answers).slice(0,5);S.ord=shuf([...u,...shuf(SEED).slice(0,8-u.length)]);S.k=0;S.sw={}};
+const two=(n,y)=>`<div class="two"><button data-s="0"><i>${cross}</i>${n}</button><button class="y" data-s="1"><i>${heart}</i>${y}</button></div>`;
+const AF=[['interest','この町への興味は、変わりましたか？',['うすれた','変わらない','少し持った','とても持った'],[3,2,1,0]],['want','行ってみたくなりましたか？',['今はいいかな','ちょっと気になる','行きたい'],[2,1,0]],['society','町が抱える課題について、もっと知りたいと思いましたか？',['あまり','少し','知りたい'],[2,1,0]]];
+const res=()=>{const all=[...SEED,...R.answers],L=all.map(a=>{const v=R.votes[a.id]||[0,0];return {...a,n:v[0],p:v[0]?v[1]/v[0]:0}}).filter(a=>a.n>=3).sort((a,b)=>b.p-a.p).slice(0,3);return R.n>=5&&L.length?`<h2 style="font-size:21px;margin-top:24px">みんなが選んだ答え</h2>${L.map(a=>`<div class="rk"><p class="u">${esc(a.x)}</p><div><i style="width:${a.p*50}%"></i>${a.n}人中${Math.round(a.p*a.n)}人がいいね</div></div>`).join('')}`:'<p class="note" style="margin-top:18px">みんなの結果は、5人以上集まったらここに出ます。</p>'};
+const V=[
+()=>`<header class="bar"><h1>KOREKARA</h1><button class="ic r" data-m aria-label="このアプリについて"><svg viewBox="0 0 26 26"><path d="M2 5h22M2 13h22M2 21h22" stroke="#17382a" stroke-width="2"/></svg></button></header><main><div class="pad"><span class="stamp m">今週のくじ</span><h2 class="town" id="tn">${T.t}</h2></div><img class="ph" src="../img/yuki.jpg" alt="雪国の町のイメージ"><div class="pad"><h2 class="q">${sp(T.h)}</h2><p>今週は、みんなでこの町をのぞきます。約3分です。</p></div><div class="sp"></div><button class="cta" data-v="1">この町をのぞく</button><p class="foot">答えは名前なしで集計し、町に紹介する資料に使います。<button class="lk" style="display:inline;margin:0;padding:0;font-size:inherit" data-m>くわしく</button></p></main>`,
+()=>bar('のぞく前に')+`<main><div class="pad"><h2 class="q" style="padding-top:28px">${sp(['十日町市を、','知っていましたか？'])}</h2></div><div class="op">${['初めて知った','名前だけ知っていた','よく知っている','行ったことがある'].map((x,k)=>`<button data-q="${k}">${x}</button>`).join('')}</div></main>`,
+()=>bar(T.s,`${S.f+1}/${T.P.length}`)+`<main><p class="m" style="text-align:center;padding:14px 20px 0">気になる？</p><div class="deck s">${spot(S.f,'')}${spot(S.f+1,'b1')}</div>${two('ふつう','気になる')}</main>`,
+()=>bar('町のことを考える')+`<main><div class="pad"><h2 class="q">${sp(T.q)}</h2><textarea id="tx" maxlength="60" aria-label="あなたの答え" placeholder="思いついたことを、ひとこと">${esc(S.txt)}</textarea><p class="note" style="margin-top:10px">名前や連絡先は書かないでください。運営が読んだあと、ほかの人にも名前なしで見せることがあります。</p></div><div class="sp"></div><button class="cta" id="post" data-go ${S.txt.trim()?'':'disabled'}>答えて、次へ</button><button class="lk b" data-skip>書かずに、選ぶだけにする</button></main>`,
+()=>bar('いいと思う？',`${S.k+1}/${S.ord.length}`)+`<main><p class="m" style="text-align:center;padding:14px 20px 0;font-size:17px">${T.q.join('')}</p><div class="deck">${card(S.k,'')}${card(S.k+1,'b1')}</div>${two('うーん','いいね')}</main>`,
+()=>bar('最後に、3つだけ','',0)+`<main><div class="pad">${AF.map(q=>`<div class="qs" role="group" aria-label="${q[1]}"><h2>${q[1]}</h2><div class="ch ${q[2].length==3?'t':''}">${q[3].map(k=>`<button data-af="${q[0]}" data-n="${k}" aria-pressed="${S.a[q[0]]===k}">${q[2][k]}</button>`).join('')}</div></div>`).join('')}</div><div class="sp"></div><button class="cta" id="fin" data-fin ${AF.every(q=>q[0] in S.a)?'':'disabled'}>終わる</button></main>`,
+,
+()=>{const m=LS.get(),e=KK.next(0),sv=(m.save||[]).includes(TOWN);return bar('十日町市に出会いました','',0)+`<main><div class="pad"><svg class="map" viewBox="0 0 616 560" role="img" aria-label="日本発見マップ。新潟県が光っている" style="max-width:300px;margin:14px auto 0">${KK.map([T.pf])}</svg><p style="text-align:center"><b>日本発見マップ：1つ目の町</b></p><div class="big"><button data-save aria-pressed="${sv}">${sv?'行きたい町に入れた':'行きたい町に入れる'}</button><button data-share>友達に送る</button></div><p id="sm" role="status" class="note" style="text-align:center"></p><a class="lnk" href="${OUT}" target="_blank" rel="noopener" data-out="kankou">十日町市観光協会のページを見る</a>${e?`<div class="eve"><span>次のイベント</span><b>${KK.left(e)}</b><h2>${e.n}</h2><p>${e.w}<br>${e.p}<br><a href="${e.u}" target="_blank" rel="noopener" data-ev>くわしいページ</a></p></div>`:''}<h2 style="font-size:21px;margin-top:24px">4枚の出典</h2>${T.P.map((p,k)=>`<p style="font-size:15px;margin-top:6px"><a style="color:var(--beni)" href="${p[6]}" target="_blank" rel="noopener" data-out="card${k}">${p[0]}：${p[1]}</a></p>`).join('')}<p class="note" style="margin-top:6px">${CHECK}に確認しました。行く前に公式ページで確かめてください。</p>${res()}</div><div class="sp"></div><p class="foot" style="margin-top:20px">次の町は、来週。また、のぞきに来てください。</p><button class="lk" data-m>このアプリについて</button></main>`}];
+function draw(){A.innerHTML=(DB.url?TOWN=='test'?'<div class="warn">練習用です。本番の集計には入りません。</div>':'':'<div class="warn">準備中です。答えは、まだ保存されません。</div>')+V[S.v]()+'<div class="menu" id="mn" hidden></div>';scrollTo(0,0);if(S.v==2||S.v==4)drag()}
+function swipe(y){if(busy||S.v!=2&&S.v!=4)return;busy=true;const c=$('#cd'),done=()=>{busy=false;const v=S.v;if(v==2){rec('card',S.f,y);if(++S.f>=T.P.length)S.v=3}else{rec('vote',S.ord[S.k].id,y);if(++S.k>=S.ord.length)S.v=5}draw();const f=S.v==v&&$(`[data-s="${y}"]`);if(f)f.focus({preventScroll:true})};
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches)return done();c.querySelector(y?'.y':'.n').style.opacity=1;c.style.transition='transform .28s ease-in,opacity .28s';c.style.transform=`translateX(${y?130:-130}%) rotate(${y?16:-16}deg)`;c.style.opacity=.3;setTimeout(done,270)}
+function drag(){const c=$('#cd');let x0=null,dx=0;c.onpointerdown=e=>{if(busy)return;x0=e.clientX;dx=0;c.setPointerCapture(e.pointerId);c.style.transition=''};
+ c.onpointermove=e=>{if(x0==null||busy)return;dx=e.clientX-x0;c.style.transform=`translateX(${dx}px) rotate(${dx/18}deg)`;c.querySelector('.y').style.opacity=Math.max(0,Math.min(1,dx/80));c.querySelector('.n').style.opacity=Math.max(0,Math.min(1,-dx/80))};
+ const back=()=>{x0=null;c.style.transition='transform .2s';c.style.transform='';c.querySelectorAll('.tag').forEach(t=>t.style.opacity=0)};
+ c.onpointerup=()=>{if(x0==null)return;if(Math.abs(dx)>80){x0=null;swipe(dx>0?1:0)}else back()};c.onpointercancel=back}
+addEventListener('keydown',e=>{if((S.v==2||S.v==4)&&$('#mn').hidden){if(e.key=='ArrowRight')swipe(1);if(e.key=='ArrowLeft')swipe(0)}});
+function about(msg){const m=$('#mn');m.hidden=false;m.innerHTML=`<header class="bar"><h1>このアプリについて</h1><button class="ic r" data-x aria-label="閉じる"><svg viewBox="0 0 26 26"><path d="M4 4l18 18M22 4L4 22" stroke="#17382a" stroke-width="2"/></svg></button></header><div class="pad" style="padding-top:18px"><p>KOREKARAは、個人が作っている試作です。自治体との正式な提携は、まだありません。</p><h2 style="font-size:21px;margin-top:22px">集めるもの</h2><p>選んだ答え、書いた一言、見たページ、来た週。同じ人かどうかを見分けるための、でたらめな番号を1つ使います。名前、連絡先、位置は集めません。</p><h2 style="font-size:21px;margin-top:22px">使い道</h2><p>人数にまとめて、町や観光協会に紹介する資料に使います。書いた一言は、名前なしで紹介することがあります。</p><h2 style="font-size:21px;margin-top:22px">消したいとき</h2><p>この端末から送った記録を、全部消せます。</p><div class="big"><button data-forget>わたしの記録を消す</button></div><p id="fm" role="status">${msg||''}</p></div>`;m.querySelector('button').focus()}
+A.addEventListener('input',e=>{if(e.target.id=='tx'){S.txt=e.target.value;$('#post').disabled=!S.txt.trim()}});
+A.addEventListener('click',async e=>{const l=e.target.closest('a');if(l){if('ev' in l.dataset)rec('event','next');else if(l.dataset.out)rec('out',l.dataset.out);return}
+ const b=e.target.closest('button');if(!b||busy)return;const d=b.dataset;
+ if('m' in d)return about();if('x' in d)return $('#mn').hidden=true;if(d.s)return swipe(+d.s);
+ if('forget' in d){b.disabled=true;try{if(DB.url)await call('kk_forget',{p_who:mem.who});Q=[];try{localStorage.removeItem('kk-mvp')}catch(x){}mem.who=crypto.randomUUID();S={v:0,f:0,k:0,txt:'',ord:[],sw:{},a:{}};draw();about('消しました。')}catch(x){b.disabled=false;$('#fm').textContent='消せませんでした。電波のいい所で、もう一度お試しください。'}return}
+ if('share' in d){const u=location.origin+location.pathname+'?from=share',t='今週の町は、新潟県の十日町市。サッカー選手が、田んぼを守る町でした。';try{if(navigator.share)await navigator.share({text:t,url:u});else{await navigator.clipboard.writeText(t+' '+u);$('#sm').textContent='リンクをコピーしました。'}rec('share')}catch(x){if(x.name!='AbortError')$('#sm').textContent='送れませんでした。リンク：'+u}return}
+ if('save' in d){const s=LS.get().save||[],on=!s.includes(TOWN);LS.set({save:on?[...s,TOWN]:s.filter(x=>x!=TOWN)});rec('save','',on?1:0);b.setAttribute('aria-pressed',on);b.textContent=on?'行きたい町に入れた':'行きたい町に入れる';return}
+ if(d.af){S.a[d.af]=+d.n;rec(d.af,'',+d.n);A.querySelectorAll(`[data-af="${d.af}"]`).forEach(x=>x.setAttribute('aria-pressed',x==b));$('#fin').disabled=!AF.every(q=>q[0] in S.a);return}
+ if('fin' in d){rec('done');LS.set({who:mem.who,done:{...(LS.get().done||{}),[TOWN]:1}});S.v=7;R.n++;draw();setTimeout(load,1200);return}
+ if('q' in d){LS.set({who:mem.who});rec('before','',+d.q);S.f=0;S.v=2}
+ else if('go' in d||'skip' in d){S.txt='skip' in d?'':S.txt.trim();if(S.txt)put('kk_say',{p_txt:S.txt});deal();S.v=4}
+ else if('b' in d){if(S.v==2&&S.f)S.f--;else if(S.v==4&&S.k)S.k--;else{S.v--;if(S.v==2)S.f=T.P.length-1}}
+ else if(d.v)S.v=+d.v;
+ draw()});
+draw();flush();
+</script></body></html>

@@ -17,3 +17,10 @@
 手元で見るには、ここで `python3 -m http.server` を実行して http://localhost:8000 を開きます。
 
 `fonts/` には、ページで使っている文字だけが入っています。文字を増やしたら `python3 tools/fonts.py` で作り直してください。
+
+## 本番用のアプリ（MVP）
+
+- `app/` … 今週の町、参加前後の質問、スワイプ、保存、シェア。`?test` を付けると練習用で、本番の集計に入らない。`?from=instagram` のように付けると、どこから来たかを数える
+- `app/admin.html` … 運営だけの集計画面（合言葉が必要）
+- `app/api.js` … 保存先（Supabase）のURLと公開キー
+- `db/schema.sql` … データベースの設計
