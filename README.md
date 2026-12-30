@@ -26,3 +26,4 @@
 - `db/schema.sql` … データベースの設計
 - `app/kuraberu.html` … 無料の地域と有料の地域の体験をくらべる（`app/?yuryo` が有料の見本。架空の町で、何も記録しない）
 - `about/` … 「これから」という名前に込めた思い
+- `menu.js` … スマホのメニュー。ヘッダーは index / about / region / app/kuraberu で同じもの
