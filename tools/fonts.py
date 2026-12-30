@@ -3,7 +3,7 @@
 """
 import glob, pathlib, subprocess, sys
 root = pathlib.Path(__file__).resolve().parent.parent
-text = "".join(p.read_text() for p in [root/"index.html", root/"demo/index.html", root/"region/index.html", root/"town/index.html", root/"data.js", root/"app/index.html", root/"app/admin.html"])
+text = "".join(p.read_text() for p in [root/"index.html", root/"demo/index.html", root/"region/index.html", root/"town/index.html", root/"data.js", root/"app/index.html", root/"app/admin.html", root/"app/kuraberu.html", root/"about/index.html"])
 # 見本では利用者が自由に入力するため、かなと英数字は全部入れる
 text += "".join(map(chr, [*range(0x20, 0x7f), *range(0x3041, 0x30ff)]))
 (root/"tools/.chars").write_text("".join(sorted(set(text))))
